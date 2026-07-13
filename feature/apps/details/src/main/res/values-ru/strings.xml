@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Информация о приложении</string>
+
+    <string name="apps_details_package_name">Имя пакета</string>
+    <string name="apps_details_version">Версия</string>
+    <string name="apps_details_version_code">Код версии</string>
+    <string name="apps_details_type">Тип</string>
+    <string name="apps_details_type_system_app">Системное приложение</string>
+    <string name="apps_details_type_user_app">Пользовательское приложение</string>
+    <string name="apps_details_target_sdk">Целевая версия SDK</string>
+    <string name="apps_details_installer">Установщик</string>
+
+    <string name="apps_details_risk_header">Риск</string>
+    <string name="apps_details_risk_probability">Вероятность риска</string>
+
+    <string name="apps_details_dates_header">Даты</string>
+    <string name="apps_details_installed">Установлено</string>
+    <string name="apps_details_updated">Обновлено</string>
+
+    <string name="apps_details_permissions_size">Разрешения</string>
+
+    <string name="apps_details_show_less">Скрыть</string>
+    <string name="apps_details_show_more">Ещё</string>
+
+    <string name="risk_safe">Безопасно</string>
+    <string name="risk_low">Низкий риск</string>
+    <string name="risk_medium">Средний риск</string>
+    <string name="risk_high">Высокий риск</string>
+    <string name="risk_critical">Критический риск</string>
+
+    <string name="risk_installation_title">Риск установки</string>
+    <string name="risk_system_configuration_title">Риск конфигурации системы</string>
+    <string name="risk_permissions_title">Риск разрешений</string>
+    <string name="risk_ui_abuse_title">Риск злоупотребления интерфейсом</string>
+
+    <string name="risk_installation_description">Риски, связанные с процессом установки.</string>
+    <string name="risk_system_configuration_description">Риски из‑за неверных настроек системы.</string>
+    <string name="risk_permissions_description">Риски из‑за чрезмерных или небезопасных разрешений.</string>
+    <string name="risk_ui_abuse_description">Риски от манипуляций или злоупотребления интерфейсом.</string>
+
+    <string name="risk_rule_accesibility">Приложение использует Accessibility Service, что позволяет читать экран и выполнять автоматические действия</string>
+    <string name="risk_rule_accessibility_plus">Accessibility в сочетании с overlay, уведомлениями или полноэкранным режимом может указывать на риск перехвата экрана</string>
+    <string name="risk_rule_access_sms_otp_bypass">Accessibility вместе с доступом к SMS указывает на высокий риск перехвата OTP</string>
+    <string name="risk_rule_access_notifications_abuse">Accessibility вместе с доступом к уведомлениям позволяет полностью контролировать уведомления и интерфейс</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">Отправка SMS вместе с автозапуском или Accessibility указывает на поведение банковского трояна</string>
+    <string name="risk_rule_access_vpn_traffic">Accessibility вместе с VPN может позволить перехват трафика и контроль интерфейса</string>
+    <string name="risk_rule_installer">Приложение может устанавливать другие приложения, видеть установленные пакеты и управлять устройством</string>
+    <string name="risk_rule_storage_sms_file">Полный доступ к файлам вместе с SMS или Accessibility может привести к утечке данных и OTP</string>
+    <string name="risk_rule_debuggable">Приложение доступно для отладки</string>
+    <string name="risk_rule_old_sdk">Приложение использует устаревшую версию SDK</string>
+    <string name="risk_rule_dropper_install">Может устанавливать приложения без ведома пользователя</string>
+    <string name="risk_rule_null_installer">Приложение установлено вне доверенного магазина</string>
+
+    <string name="risk_accessibility_overlay_phishing">Accessibility вместе с overlay может позволить фишинг и кражу данных</string>
+    <string name="risk_accessibility_otp_interception">Accessibility вместе с доступом к SMS может позволить перехват OTP и обход 2FA</string>
+    <string name="risk_accessibility_call_log_abuse">Accessibility вместе с журналом звонков может позволить кражу истории и автозвонки</string>
+    <string name="risk_accessibility_media_spying">Accessibility вместе с камерой или микрофоном может позволить скрытую запись</string>
+    <string name="risk_accessibility_persistence">Accessibility вместе с автозапуском обеспечивает сохранение после перезагрузки</string>
+    <string name="risk_accessibility_app_install_abuse">Accessibility вместе с установкой приложений может позволить скрытую установку вредоносного ПО</string>
+
+    <string name="perm_bind_accessibility_service">Полный контроль устройства через Accessibility Service</string>
+    <string name="perm_system_alert_window">Может отображаться поверх других приложений (overlay атаки)</string>
+    <string name="perm_manage_external_storage">Полный доступ ко всем файлам устройства</string>
+    <string name="perm_send_sms">Может отправлять SMS</string>
+    <string name="perm_receive_sms">Может получать SMS</string>
+    <string name="perm_read_sms">Может читать SMS (риск перехвата OTP)</string>
+    <string name="perm_request_install_packages">Может устанавливать приложения из неизвестных источников</string>
+    <string name="perm_query_all_packages">Может видеть все установленные приложения</string>
+    <string name="perm_read_phone_state">Доступ к состоянию телефона и идентификаторам</string>
+    <string name="perm_process_outgoing_calls">Может отслеживать исходящие звонки</string>
+    <string name="perm_read_call_log">Доступ к истории звонков</string>
+    <string name="perm_call_phone">Может совершать звонки</string>
+    <string name="perm_access_fine_location">Доступ к точному местоположению</string>
+    <string name="perm_access_background_location">Доступ к местоположению в фоне</string>
+    <string name="perm_receive_boot_completed">Может запускаться после перезагрузки</string>
+    <string name="perm_ignore_battery_optimizations">Может игнорировать оптимизации батареи</string>
+    <string name="perm_camera">Доступ к камере</string>
+    <string name="perm_record_audio">Доступ к микрофону</string>
+    <string name="perm_nearby_wifi_devices">Доступ к ближайшим Wi-Fi устройствам</string>
+    <string name="perm_bluetooth_connect">Доступ к Bluetooth устройствам</string>
+    <string name="perm_post_notifications">Может отправлять уведомления</string>
+    <string name="perm_read_media_images">Доступ к изображениям и медиафайлам</string>
+</resources>

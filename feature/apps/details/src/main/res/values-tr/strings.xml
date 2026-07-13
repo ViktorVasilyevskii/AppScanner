@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Uygulama bilgileri</string>
+
+    <string name="apps_details_package_name">Paket adı</string>
+    <string name="apps_details_version">Sürüm</string>
+    <string name="apps_details_version_code">Sürüm kodu</string>
+    <string name="apps_details_type">Tür</string>
+    <string name="apps_details_type_system_app">Sistem uygulaması</string>
+    <string name="apps_details_type_user_app">Kullanıcı uygulaması</string>
+    <string name="apps_details_target_sdk">Hedef SDK sürümü</string>
+    <string name="apps_details_installer">Yükleyici</string>
+
+    <string name="apps_details_risk_header">Risk</string>
+    <string name="apps_details_risk_probability">Risk olasılığı</string>
+
+    <string name="apps_details_dates_header">Tarihler</string>
+    <string name="apps_details_installed">Yüklendi</string>
+    <string name="apps_details_updated">Güncellendi</string>
+
+    <string name="apps_details_permissions_size">İzinler</string>
+
+    <string name="apps_details_show_less">Daha az göster</string>
+    <string name="apps_details_show_more">daha fazla</string>
+
+    <string name="risk_safe">Güvenli</string>
+    <string name="risk_low">Düşük risk</string>
+    <string name="risk_medium">Orta risk</string>
+    <string name="risk_high">Yüksek risk</string>
+    <string name="risk_critical">Kritik risk</string>
+
+    <string name="risk_installation_title">Kurulum Riski</string>
+    <string name="risk_system_configuration_title">Sistem Yapılandırma Riski</string>
+    <string name="risk_permissions_title">İzinler Riski</string>
+    <string name="risk_ui_abuse_title">UI Kötüye Kullanım Riski</string>
+
+    <string name="risk_installation_description">Kurulum işlemiyle ilgili riskler.</string>
+    <string name="risk_system_configuration_description">Yanlış sistem yapılandırmalarından kaynaklanan riskler.</string>
+    <string name="risk_permissions_description">Aşırı veya güvensiz izinlerden kaynaklanan riskler.</string>
+    <string name="risk_ui_abuse_description">UI’nin kötüye kullanımı veya manipülasyonundan kaynaklanan riskler.</string>
+
+    <string name="risk_rule_accesibility">Uygulama, ekran okuma ve otomatik eylemler sağlayan Erişilebilirlik Hizmetini kullanır</string>
+    <string name="risk_rule_accessibility_plus">Erişilebilirlik ile birlikte üst pencere, bildirimler veya tam ekran niyeti, ekran ele geçirme riskini gösterebilir</string>
+    <string name="risk_rule_access_sms_otp_bypass">Erişilebilirlik ile birlikte SMS okuma/ alma, yüksek OTP ele geçirme riski olduğunu gösterir</string>
+    <string name="risk_rule_access_notifications_abuse">Erişilebilirlik ile birlikte bildirim erişimi, bildirimler ve kullanıcı arayüzü üzerinde tam kontrol sağlar</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">SMS gönderme ile birlikte otomatik başlatma veya erişilebilirlik, tipik bir bankacılık truva atı davranışını gösterir</string>
+    <string name="risk_rule_access_vpn_traffic">Erişilebilirlik ile birlikte VPN, trafik ele geçirme ve kullanıcı arayüzü kontrolüne izin verebilir</string>
+    <string name="risk_rule_installer">Uygulama diğer uygulamaları kurabilir, yüklü paketleri sorgulayabilir ve cihaz davranışını kontrol edebilir</string>
+    <string name="risk_rule_storage_sms_file">Tam dosya erişimi ile birlikte SMS veya erişilebilirlik, veri ve OTP sızıntısına yol açabilir</string>
+    <string name="risk_rule_debuggable">Uygulama hata ayıklanabilir durumda</string>
+    <string name="risk_rule_old_sdk">Uygulama eski bir sürümü hedefliyor</string>
+    <string name="risk_rule_dropper_install">Uygulamaları kullanıcı farkında olmadan yükleyebilir</string>
+    <string name="risk_rule_null_installer">Uygulama güvenilir mağaza dışında yüklendi</string>
+
+    <string name="risk_accessibility_overlay_phishing">Erişilebilirlik ile birlikte üst pencere, kimlik avı saldırılarına ve kimlik bilgisi hırsızlığına olanak verebilir</string>
+    <string name="risk_accessibility_otp_interception">Erişilebilirlik ile birlikte SMS erişimi, OTP ele geçirme ve 2FA atlatmaya izin verebilir</string>
+    <string name="risk_accessibility_call_log_abuse">Erişilebilirlik ile birlikte arama kayıtları, arama geçmişi hırsızlığına ve otomatik aramalara izin verebilir</string>
+    <string name="risk_accessibility_media_spying">Erişilebilirlik ile birlikte kamera veya mikrofon, gizli kayıt veya casusluğa olanak tanıyabilir</string>
+    <string name="risk_accessibility_persistence">Erişilebilirlik ile birlikte otomatik başlatma, cihaz yeniden başlatıldıktan sonra kalıcılık sağlayabilir</string>
+    <string name="risk_accessibility_app_install_abuse">Erişilebilirlik ile birlikte yükleme izinleri, sessiz kötü amaçlı yazılım yüklenmesine izin verebilir</string>
+
+    <string name="perm_bind_accessibility_service">Erişilebilirlik Hizmeti aracılığıyla tam cihaz kontrolü</string>
+    <string name="perm_system_alert_window">Diğer uygulamaların üzerine çizim yapabilir (üst pencere saldırıları)</string>
+    <string name="perm_manage_external_storage">Cihazdaki tüm dosyalara tam erişim</string>
+    <string name="perm_send_sms">SMS mesajları gönderebilir</string>
+    <string name="perm_receive_sms">SMS mesajları alabilir</string>
+    <string name="perm_read_sms">SMS mesajlarını okuyabilir (OTP riski)</string>
+    <string name="perm_request_install_packages">Bilinmeyen kaynaklardan uygulama yükleyebilir</string>
+    <string name="perm_query_all_packages">Yüklü tüm uygulamaları görebilir</string>
+    <string name="perm_read_phone_state">Telefon durumuna ve tanımlayıcılara erişim</string>
+    <string name="perm_process_outgoing_calls">Giden aramaları izleyebilir</string>
+    <string name="perm_read_call_log">Arama geçmişine erişim</string>
+    <string name="perm_call_phone">Telefon araması yapabilir</string>
+    <string name="perm_access_fine_location">Hassas konuma erişim</string>
+    <string name="perm_access_background_location">Arka planda konuma erişim</string>
+    <string name="perm_receive_boot_completed">Başlatmadan sonra otomatik başlayabilir</string>
+    <string name="perm_ignore_battery_optimizations">Pil optimizasyonlarını atlayabilir</string>
+    <string name="perm_camera">Kameraya erişim</string>
+    <string name="perm_record_audio">Mikrofona erişim</string>
+    <string name="perm_nearby_wifi_devices">Yakındaki Wi-Fi cihazlarına erişim</string>
+    <string name="perm_bluetooth_connect">Bluetooth cihazlarına erişim</string>
+    <string name="perm_post_notifications">Bildirim gönderebilir</string>
+    <string name="perm_read_media_images">Görsellere ve medya dosyalarına erişim</string>
+</resources>

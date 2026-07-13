@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Thông tin ứng dụng</string>
+
+    <string name="apps_details_package_name">Tên gói</string>
+    <string name="apps_details_version">Phiên bản</string>
+    <string name="apps_details_version_code">Mã phiên bản</string>
+    <string name="apps_details_type">Loại</string>
+    <string name="apps_details_type_system_app">Ứng dụng hệ thống</string>
+    <string name="apps_details_type_user_app">Ứng dụng người dùng</string>
+    <string name="apps_details_target_sdk">Phiên bản Target SDK</string>
+    <string name="apps_details_installer">Trình cài đặt</string>
+
+    <string name="apps_details_risk_header">Rủi ro</string>
+    <string name="apps_details_risk_probability">Xác suất rủi ro</string>
+
+    <string name="apps_details_dates_header">Ngày</string>
+    <string name="apps_details_installed">Đã cài đặt</string>
+    <string name="apps_details_updated">Đã cập nhật</string>
+
+    <string name="apps_details_permissions_size">Quyền</string>
+
+    <string name="apps_details_show_less">Hiển thị ít hơn</string>
+    <string name="apps_details_show_more">thêm</string>
+
+    <string name="risk_safe">An toàn</string>
+    <string name="risk_low">Rủi ro thấp</string>
+    <string name="risk_medium">Rủi ro trung bình</string>
+    <string name="risk_high">Rủi ro cao</string>
+    <string name="risk_critical">Rủi ro nghiêm trọng</string>
+
+    <string name="risk_installation_title">Rủi ro cài đặt</string>
+    <string name="risk_system_configuration_title">Rủi ro cấu hình hệ thống</string>
+    <string name="risk_permissions_title">Rủi ro quyền</string>
+    <string name="risk_ui_abuse_title">Rủi ro lạm dụng giao diện</string>
+
+    <string name="risk_installation_description">Rủi ro liên quan đến quá trình cài đặt.</string>
+    <string name="risk_system_configuration_description">Rủi ro do cấu hình hệ thống sai.</string>
+    <string name="risk_permissions_description">Rủi ro do quyền quá mức hoặc không an toàn.</string>
+    <string name="risk_ui_abuse_description">Rủi ro từ thao túng hoặc lạm dụng giao diện người dùng.</string>
+
+    <string name="risk_rule_accesibility">Ứng dụng sử dụng dịch vụ Accessibility cho phép đọc màn hình và thực hiện hành động tự động</string>
+    <string name="risk_rule_accessibility_plus">Accessibility kết hợp với lớp phủ, thông báo hoặc intent toàn màn hình có thể cho thấy nguy cơ chiếm quyền điều khiển màn hình</string>
+    <string name="risk_rule_access_sms_otp_bypass">Accessibility kết hợp với quyền đọc/nhận SMS cho thấy nguy cơ cao chặn OTP</string>
+    <string name="risk_rule_access_notifications_abuse">Accessibility kết hợp với quyền truy cập thông báo cho phép kiểm soát hoàn toàn thông báo và giao diện</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">Gửi SMS kết hợp với tự khởi động hoặc accessibility cho thấy hành vi điển hình của trojan ngân hàng</string>
+    <string name="risk_rule_access_vpn_traffic">Accessibility kết hợp với VPN có thể cho phép chặn lưu lượng và kiểm soát giao diện</string>
+    <string name="risk_rule_installer">Ứng dụng có thể cài đặt ứng dụng khác, truy vấn gói đã cài và kiểm soát hành vi thiết bị</string>
+    <string name="risk_rule_storage_sms_file">Truy cập đầy đủ file kết hợp với SMS hoặc accessibility có thể dẫn đến rò rỉ dữ liệu và OTP</string>
+    <string name="risk_rule_debuggable">Ứng dụng có thể gỡ lỗi (debuggable)</string>
+    <string name="risk_rule_old_sdk">Ứng dụng nhắm đến phiên bản cũ</string>
+    <string name="risk_rule_dropper_install">Có thể cài đặt ứng dụng mà người dùng không hề hay biết</string>
+    <string name="risk_rule_null_installer">Ứng dụng được cài đặt từ nguồn không tin cậy</string>
+
+    <string name="risk_accessibility_overlay_phishing">Accessibility kết hợp với lớp phủ có thể kích hoạt tấn công lừa đảo và đánh cắp thông tin đăng nhập</string>
+    <string name="risk_accessibility_otp_interception">Accessibility kết hợp với quyền truy cập SMS có thể cho phép chặn OTP và vượt qua 2FA</string>
+    <string name="risk_accessibility_call_log_abuse">Accessibility kết hợp với nhật ký cuộc gọi có thể cho phép đánh cắp lịch sử cuộc gọi và tự động gọi điện</string>
+    <string name="risk_accessibility_media_spying">Accessibility kết hợp với camera hoặc micrô có thể cho phép ghi âm hoặc theo dõi lén lút</string>
+    <string name="risk_accessibility_persistence">Accessibility kết hợp với tự khởi động có thể cho phép duy trì hoạt động sau khi khởi động lại thiết bị</string>
+    <string name="risk_accessibility_app_install_abuse">Accessibility kết hợp với quyền cài đặt có thể cho phép cài đặt phần mềm độc hại âm thầm</string>
+
+    <string name="perm_bind_accessibility_service">Kiểm soát hoàn toàn thiết bị qua dịch vụ Accessibility</string>
+    <string name="perm_system_alert_window">Có thể vẽ lên trên ứng dụng khác (tấn công bằng lớp phủ)</string>
+    <string name="perm_manage_external_storage">Truy cập đầy đủ tất cả file trên thiết bị</string>
+    <string name="perm_send_sms">Có thể gửi tin nhắn SMS</string>
+    <string name="perm_receive_sms">Có thể nhận tin nhắn SMS</string>
+    <string name="perm_read_sms">Có thể đọc tin nhắn SMS (nguy cơ lộ OTP)</string>
+    <string name="perm_request_install_packages">Có thể cài đặt ứng dụng từ nguồn không xác định</string>
+    <string name="perm_query_all_packages">Có thể xem tất cả ứng dụng đã cài đặt</string>
+    <string name="perm_read_phone_state">Truy cập trạng thái điện thoại và mã định danh</string>
+    <string name="perm_process_outgoing_calls">Có thể giám sát cuộc gọi đi</string>
+    <string name="perm_read_call_log">Truy cập lịch sử cuộc gọi</string>
+    <string name="perm_call_phone">Có thể thực hiện cuộc gọi</string>
+    <string name="perm_access_fine_location">Truy cập vị trí chính xác</string>
+    <string name="perm_access_background_location">Truy cập vị trí trong nền</string>
+    <string name="perm_receive_boot_completed">Có thể tự động khởi động sau khi bật máy</string>
+    <string name="perm_ignore_battery_optimizations">Có thể vượt qua tối ưu hóa pin</string>
+    <string name="perm_camera">Truy cập camera</string>
+    <string name="perm_record_audio">Truy cập micrô</string>
+    <string name="perm_nearby_wifi_devices">Truy cập thiết bị Wi-Fi gần đó</string>
+    <string name="perm_bluetooth_connect">Truy cập thiết bị Bluetooth</string>
+    <string name="perm_post_notifications">Có thể gửi thông báo</string>
+    <string name="perm_read_media_images">Truy cập ảnh và tệp phương tiện</string>
+</resources>

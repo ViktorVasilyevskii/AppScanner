@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Informações do aplicativo</string>
+
+    <string name="apps_details_package_name">Nome do pacote</string>
+    <string name="apps_details_version">Versão</string>
+    <string name="apps_details_version_code">Código da versão</string>
+    <string name="apps_details_type">Tipo</string>
+    <string name="apps_details_type_system_app">Aplicativo do sistema</string>
+    <string name="apps_details_type_user_app">Aplicativo do usuário</string>
+    <string name="apps_details_target_sdk">Versão do SDK alvo</string>
+    <string name="apps_details_installer">Instalador</string>
+
+    <string name="apps_details_risk_header">Risco</string>
+    <string name="apps_details_risk_probability">Probabilidade de risco</string>
+
+    <string name="apps_details_dates_header">Datas</string>
+    <string name="apps_details_installed">Instalado</string>
+    <string name="apps_details_updated">Atualizado</string>
+
+    <string name="apps_details_permissions_size">Permissões</string>
+
+    <string name="apps_details_show_less">Mostrar menos</string>
+    <string name="apps_details_show_more">Mais</string>
+
+    <string name="risk_safe">Seguro</string>
+    <string name="risk_low">Risco baixo</string>
+    <string name="risk_medium">Risco médio</string>
+    <string name="risk_high">Risco alto</string>
+    <string name="risk_critical">Risco crítico</string>
+
+    <string name="risk_installation_title">Risco de instalação</string>
+    <string name="risk_system_configuration_title">Risco de configuração do sistema</string>
+    <string name="risk_permissions_title">Risco de permissões</string>
+    <string name="risk_ui_abuse_title">Risco de abuso da UI</string>
+
+    <string name="risk_installation_description">Riscos relacionados ao processo de instalação.</string>
+    <string name="risk_system_configuration_description">Riscos devido a configurações do sistema incorretas.</string>
+    <string name="risk_permissions_description">Riscos devido a permissões excessivas ou inseguras.</string>
+    <string name="risk_ui_abuse_description">Riscos de manipulação ou abuso da interface do usuário.</string>
+
+    <string name="risk_rule_accesibility">A aplicação usa o Serviço de Acessibilidade, que permite leitura de ecrã e ações automatizadas</string>
+    <string name="risk_rule_accessibility_plus">Acessibilidade combinada com sobreposição, notificações ou intenção de ecrã completo pode indicar risco de sequestro de ecrã</string>
+    <string name="risk_rule_access_sms_otp_bypass">Acessibilidade combinada com leitura/receção de SMS indica um risco elevado de interceção de OTP</string>
+    <string name="risk_rule_access_notifications_abuse">Acessibilidade combinada com acesso a notificações permite controlo total sobre notificações e interface</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">Envio de SMS combinado com arranque automático ou acessibilidade indica comportamento típico de trojan bancário</string>
+    <string name="risk_rule_access_vpn_traffic">Acessibilidade combinada com VPN pode permitir interceção de tráfego e controlo da interface</string>
+    <string name="risk_rule_installer">A aplicação pode instalar outras aplicações, consultar pacotes instalados e controlar o comportamento do dispositivo</string>
+    <string name="risk_rule_storage_sms_file">Acesso total a ficheiros combinado com SMS ou acessibilidade pode levar a fuga de dados e OTP</string>
+    <string name="risk_rule_debuggable">A aplicação é depurável</string>
+    <string name="risk_rule_old_sdk">A aplicação visa uma versão antiga do Android</string>
+    <string name="risk_rule_dropper_install">Pode instalar aplicações sem o conhecimento do utilizador</string>
+    <string name="risk_rule_null_installer">Aplicação instalada fora da loja de confiança</string>
+
+    <string name="risk_accessibility_overlay_phishing">Acessibilidade combinada com sobreposição pode permitir ataques de phishing e roubo de credenciais</string>
+    <string name="risk_accessibility_otp_interception">Acessibilidade combinada com acesso a SMS pode permitir interceção de OTP e bypass de 2FA</string>
+    <string name="risk_accessibility_call_log_abuse">Acessibilidade combinada com registos de chamadas pode permitir roubo de histórico de chamadas e chamadas automatizadas</string>
+    <string name="risk_accessibility_media_spying">Acessibilidade combinada com câmara ou microfone pode permitir gravação ou espionagem oculta</string>
+    <string name="risk_accessibility_persistence">Acessibilidade combinada com arranque automático pode permitir persistência após reinicialização do dispositivo</string>
+    <string name="risk_accessibility_app_install_abuse">Acessibilidade combinada com permissões de instalação pode permitir instalação silenciosa de malware</string>
+
+    <string name="perm_bind_accessibility_service">Controlo total do dispositivo através do Serviço de Acessibilidade</string>
+    <string name="perm_system_alert_window">Pode desenhar sobre outras aplicações (ataques de sobreposição)</string>
+    <string name="perm_manage_external_storage">Acesso total a todos os ficheiros no dispositivo</string>
+    <string name="perm_send_sms">Pode enviar mensagens SMS</string>
+    <string name="perm_receive_sms">Pode receber mensagens SMS</string>
+    <string name="perm_read_sms">Pode ler mensagens SMS (risco de OTP)</string>
+    <string name="perm_request_install_packages">Pode instalar aplicações de fontes desconhecidas</string>
+    <string name="perm_query_all_packages">Pode ver todas as aplicações instaladas</string>
+    <string name="perm_read_phone_state">Acesso ao estado do telefone e identificadores</string>
+    <string name="perm_process_outgoing_calls">Pode monitorizar chamadas de saída</string>
+    <string name="perm_read_call_log">Acesso ao histórico de chamadas</string>
+    <string name="perm_call_phone">Pode fazer chamadas telefónicas</string>
+    <string name="perm_access_fine_location">Acesso à localização precisa</string>
+    <string name="perm_access_background_location">Acesso à localização em segundo plano</string>
+    <string name="perm_receive_boot_completed">Pode iniciar automaticamente após o arranque</string>
+    <string name="perm_ignore_battery_optimizations">Pode ignorar otimizações de bateria</string>
+    <string name="perm_camera">Acesso à câmara</string>
+    <string name="perm_record_audio">Acesso ao microfone</string>
+    <string name="perm_nearby_wifi_devices">Acesso a dispositivos Wi-Fi próximos</string>
+    <string name="perm_bluetooth_connect">Acesso a dispositivos Bluetooth</string>
+    <string name="perm_post_notifications">Pode enviar notificações</string>
+    <string name="perm_read_media_images">Acesso a imagens e ficheiros multimédia</string>
+</resources>

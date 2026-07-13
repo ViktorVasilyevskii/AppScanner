@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">Ứng dụng đã cài đặt</string>
+    <string name="apps_list_search_hint">Tìm kiếm ứng dụng</string>
+    <string name="apps_list_clear_search_content_description">Xóa tìm kiếm</string>
+    <string name="apps_list_app_icon_content_description">Biểu tượng ứng dụng %1$s</string>
+
+    <string name="loading_booting_scanner_core">Đang khởi động lõi trình quét...</string>
+    <string name="loading_injecting_security_modules">Đang tải các mô-đun bảo mật...</string>
+    <string name="loading_validating_system_integrity">Đang xác thực tính toàn vẹn của hệ thống...</string>
+    <string name="loading_scanning_for_anomalies">Đang quét các bất thường...</string>
+    <string name="loading_breaking_down_app_signatures">Đang phân tích chữ ký ứng dụng...</string>
+    <string name="loading_deep_environment_analysis">Đang thực hiện phân tích môi trường chuyên sâu...</string>
+
+    <string name="loading_analyzing_applications">Đang phân tích ứng dụng</string>
+</resources>

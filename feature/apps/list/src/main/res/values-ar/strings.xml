@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">التطبيقات المثبتة</string>
+    <string name="apps_list_search_hint">البحث عن التطبيقات</string>
+    <string name="apps_list_clear_search_content_description">مسح البحث</string>
+    <string name="apps_list_app_icon_content_description">%1$s أيقونة التطبيق</string>
+
+    <string name="loading_booting_scanner_core">جاري تشغيل نواة الماسح...</string>
+    <string name="loading_injecting_security_modules">جاري تحميل وحدات الأمان...</string>
+    <string name="loading_validating_system_integrity">جاري التحقق من سلامة النظام...</string>
+    <string name="loading_scanning_for_anomalies">جاري البحث عن الشذوذ...</string>
+    <string name="loading_breaking_down_app_signatures">جاري تحليل تواقيع التطبيقات...</string>
+    <string name="loading_deep_environment_analysis">جاري إجراء تحليل عميق للبيئة...</string>
+
+    <string name="loading_analyzing_applications">جاري تحليل التطبيقات</string>
+</resources>

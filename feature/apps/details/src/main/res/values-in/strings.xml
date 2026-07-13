@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Informasi aplikasi</string>
+
+    <string name="apps_details_package_name">Nama paket</string>
+    <string name="apps_details_version">Versi</string>
+    <string name="apps_details_version_code">Kode versi</string>
+    <string name="apps_details_type">Jenis</string>
+    <string name="apps_details_type_system_app">Aplikasi sistem</string>
+    <string name="apps_details_type_user_app">Aplikasi pengguna</string>
+    <string name="apps_details_target_sdk">Versi Target SDK</string>
+    <string name="apps_details_installer">Penginstal</string>
+
+    <string name="apps_details_risk_header">Risiko</string>
+    <string name="apps_details_risk_probability">Probabilitas risiko</string>
+
+    <string name="apps_details_dates_header">Tanggal</string>
+    <string name="apps_details_installed">Diinstal</string>
+    <string name="apps_details_updated">Diperbarui</string>
+
+    <string name="apps_details_permissions_size">Izin</string>
+
+    <string name="apps_details_show_less">Tampilkan lebih sedikit</string>
+    <string name="apps_details_show_more">lainnya</string>
+
+    <string name="risk_safe">Aman</string>
+    <string name="risk_low">Risiko rendah</string>
+    <string name="risk_medium">Risiko sedang</string>
+    <string name="risk_high">Risiko tinggi</string>
+    <string name="risk_critical">Risiko kritis</string>
+
+    <string name="risk_installation_title">Risiko Instalasi</string>
+    <string name="risk_system_configuration_title">Risiko Konfigurasi Sistem</string>
+    <string name="risk_permissions_title">Risiko Izin</string>
+    <string name="risk_ui_abuse_title">Risiko Penyalahgunaan UI</string>
+
+    <string name="risk_installation_description">Risiko yang terkait dengan proses instalasi.</string>
+    <string name="risk_system_configuration_description">Risiko dari pengaturan sistem yang salah.</string>
+    <string name="risk_permissions_description">Risiko akibat izin yang berlebihan atau tidak aman.</string>
+    <string name="risk_ui_abuse_description">Risiko dari manipulasi atau penyalahgunaan UI.</string>
+
+    <string name="risk_rule_accesibility">Aplikasi menggunakan Layanan Accessibility yang memungkinkan pembacaan layar dan tindakan otomatis</string>
+    <string name="risk_rule_accessibility_plus">Accessibility yang dikombinasikan dengan overlay, notifikasi, atau fullscreen intent dapat mengindikasikan risiko pembajakan layar</string>
+    <string name="risk_rule_access_sms_otp_bypass">Accessibility yang dikombinasikan dengan akses SMS baca/terima menunjukkan risiko tinggi intersepsi OTP</string>
+    <string name="risk_rule_access_notifications_abuse">Accessibility yang dikombinasikan dengan akses notifikasi memungkinkan kontrol penuh terhadap notifikasi dan UI</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">Pengiriman SMS yang dikombinasikan dengan auto-start atau accessibility menunjukkan perilaku trojan perbankan yang umum</string>
+    <string name="risk_rule_access_vpn_traffic">Accessibility yang dikombinasikan dengan VPN dapat memungkinkan intersepsi lalu lintas dan kontrol UI</string>
+    <string name="risk_rule_installer">Aplikasi dapat menginstal aplikasi lain, memeriksa paket terinstal, dan mengontrol perilaku perangkat</string>
+    <string name="risk_rule_storage_sms_file">Akses file penuh yang dikombinasikan dengan SMS atau accessibility dapat menyebabkan kebocoran data dan OTP</string>
+    <string name="risk_rule_debuggable">Aplikasi dalam mode debug</string>
+    <string name="risk_rule_old_sdk">Aplikasi menargetkan versi Android lama</string>
+    <string name="risk_rule_dropper_install">Dapat menginstal aplikasi tanpa sepengetahuan pengguna</string>
+    <string name="risk_rule_null_installer">Aplikasi diinstal di luar toko terpercaya</string>
+
+    <string name="risk_accessibility_overlay_phishing">Accessibility yang dikombinasikan dengan overlay dapat memungkinkan serangan phishing dan pencurian kredensial</string>
+    <string name="risk_accessibility_otp_interception">Accessibility yang dikombinasikan dengan akses SMS dapat memungkinkan intersepsi OTP dan bypass 2FA</string>
+    <string name="risk_accessibility_call_log_abuse">Accessibility yang dikombinasikan dengan log panggilan dapat memungkinkan pencurian riwayat panggilan dan panggilan otomatis</string>
+    <string name="risk_accessibility_media_spying">Accessibility yang dikombinasikan dengan kamera atau mikrofon dapat memungkinkan perekaman diam-diam atau spionase</string>
+    <string name="risk_accessibility_persistence">Accessibility yang dikombinasikan dengan auto-start dapat memungkinkan persistensi setelah reboot perangkat</string>
+    <string name="risk_accessibility_app_install_abuse">Accessibility yang dikombinasikan dengan izin instalasi dapat memungkinkan instalasi malware secara diam-diam</string>
+
+    <string name="perm_bind_accessibility_service">Kontrol penuh perangkat melalui Accessibility Service</string>
+    <string name="perm_system_alert_window">Dapat menampilkan di atas aplikasi lain (serangan overlay)</string>
+    <string name="perm_manage_external_storage">Akses penuh ke semua file di perangkat</string>
+    <string name="perm_send_sms">Dapat mengirim pesan SMS</string>
+    <string name="perm_receive_sms">Dapat menerima pesan SMS</string>
+    <string name="perm_read_sms">Dapat membaca SMS (risiko OTP)</string>
+    <string name="perm_request_install_packages">Dapat menginstal aplikasi dari sumber tidak dikenal</string>
+    <string name="perm_query_all_packages">Dapat melihat semua aplikasi yang terinstal</string>
+    <string name="perm_read_phone_state">Akses ke status dan identitas telepon</string>
+    <string name="perm_process_outgoing_calls">Dapat memantau panggilan keluar</string>
+    <string name="perm_read_call_log">Akses ke riwayat panggilan</string>
+    <string name="perm_call_phone">Dapat melakukan panggilan telepon</string>
+    <string name="perm_access_fine_location">Akses lokasi presisi</string>
+    <string name="perm_access_background_location">Akses lokasi di latar belakang</string>
+    <string name="perm_receive_boot_completed">Dapat berjalan otomatis setelah boot</string>
+    <string name="perm_ignore_battery_optimizations">Dapat melewati optimasi baterai</string>
+    <string name="perm_camera">Akses kamera</string>
+    <string name="perm_record_audio">Akses mikrofon</string>
+    <string name="perm_nearby_wifi_devices">Akses perangkat Wi-Fi terdekat</string>
+    <string name="perm_bluetooth_connect">Akses perangkat Bluetooth</string>
+    <string name="perm_post_notifications">Dapat mengirim notifikasi</string>
+    <string name="perm_read_media_images">Akses gambar dan file media</string>
+</resources>

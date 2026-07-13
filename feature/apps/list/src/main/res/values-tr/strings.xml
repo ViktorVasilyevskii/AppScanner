@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">Yüklü Uygulamalar</string>
+    <string name="apps_list_search_hint">Uygulamaları ara</string>
+    <string name="apps_list_clear_search_content_description">Aramayı temizle</string>
+    <string name="apps_list_app_icon_content_description">Uygulama simgesi %1$s</string>
+
+    <string name="loading_booting_scanner_core">Tarayıcı çekirdeği başlatılıyor...</string>
+    <string name="loading_injecting_security_modules">Güvenlik modülleri yükleniyor...</string>
+    <string name="loading_validating_system_integrity">Sistem bütünlüğü doğrulanıyor...</string>
+    <string name="loading_scanning_for_anomalies">Anomaliler taranıyor...</string>
+    <string name="loading_breaking_down_app_signatures">Uygulama imzaları analiz ediliyor...</string>
+    <string name="loading_deep_environment_analysis">Derin ortam analizi sürüyor...</string>
+
+    <string name="loading_analyzing_applications">Uygulamalar analiz ediliyor</string>
+</resources>

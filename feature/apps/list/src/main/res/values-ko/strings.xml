@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">설치된 앱</string>
+    <string name="apps_list_search_hint">앱 검색</string>
+    <string name="apps_list_clear_search_content_description">검색 지우기</string>
+    <string name="apps_list_app_icon_content_description">앱 아이콘 %1$s</string>
+
+    <string name="loading_booting_scanner_core">스캐너 코어를 시작하는 중...</string>
+    <string name="loading_injecting_security_modules">보안 모듈을 로드하는 중...</string>
+    <string name="loading_validating_system_integrity">시스템 무결성을 검증하는 중...</string>
+    <string name="loading_scanning_for_anomalies">이상 징후를 검사하는 중...</string>
+    <string name="loading_breaking_down_app_signatures">앱 서명을 분석하는 중...</string>
+    <string name="loading_deep_environment_analysis">심층 환경 분석을 수행하는 중...</string>
+
+    <string name="loading_analyzing_applications">애플리케이션 분석 중</string>
+</resources>

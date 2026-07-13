@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">معلومات التطبيق</string>
+
+    <string name="apps_details_package_name">اسم الحزمة</string>
+    <string name="apps_details_version">الإصدار</string>
+    <string name="apps_details_version_code">رمز الإصدار</string>
+    <string name="apps_details_type">النوع</string>
+    <string name="apps_details_type_system_app">تطبيق نظام</string>
+    <string name="apps_details_type_user_app">تطبيق مستخدم</string>
+    <string name="apps_details_target_sdk">إصدار Target SDK</string>
+    <string name="apps_details_installer">المثبّت</string>
+
+    <string name="apps_details_risk_header">المخاطر</string>
+    <string name="apps_details_risk_probability">احتمالية المخاطر</string>
+
+    <string name="apps_details_dates_header">التواريخ</string>
+    <string name="apps_details_installed">تم التثبيت</string>
+    <string name="apps_details_updated">تم التحديث</string>
+
+    <string name="apps_details_permissions_size">الأذونات</string>
+
+    <string name="apps_details_show_less">عرض أقل</string>
+    <string name="apps_details_show_more">المزيد</string>
+
+    <string name="risk_safe">آمن</string>
+    <string name="risk_low">خطر منخفض</string>
+    <string name="risk_medium">خطر متوسط</string>
+    <string name="risk_high">خطر مرتفع</string>
+    <string name="risk_critical">خطر حرج</string>
+
+    <string name="risk_installation_title">مخاطر التثبيت</string>
+    <string name="risk_system_configuration_title">مخاطر تكوين النظام</string>
+    <string name="risk_permissions_title">مخاطر الأذونات</string>
+    <string name="risk_ui_abuse_title">مخاطر إساءة استخدام واجهة المستخدم</string>
+
+    <string name="risk_installation_description">المخاطر المتعلقة بعملية التثبيت.</string>
+    <string name="risk_system_configuration_description">المخاطر الناتجة عن إعدادات النظام غير الصحيحة.</string>
+    <string name="risk_permissions_description">المخاطر بسبب الأذونات المفرطة أو غير الآمنة.</string>
+    <string name="risk_ui_abuse_description">المخاطر الناتجة عن التلاعب بواجهة المستخدم أو إساءة استخدامها.</string>
+
+    <string name="risk_rule_accesibility">يستخدم التطبيق خدمة إمكانية الوصول التي تسمح بقراءة الشاشة وتنفيذ إجراءات تلقائية</string>
+    <string name="risk_rule_accessibility_plus">قد يشير استخدام إمكانية الوصول مع التراكب أو الإشعارات أو وضع ملء الشاشة إلى خطر الاستيلاء على الشاشة</string>
+    <string name="risk_rule_access_sms_otp_bypass">يشير استخدام إمكانية الوصول مع قراءة/استقبال الرسائل القصيرة إلى خطر عالٍ لاعتراض رموز OTP</string>
+    <string name="risk_rule_access_notifications_abuse">يتيح استخدام إمكانية الوصول مع الوصول إلى الإشعارات تحكماً كاملاً في الإشعارات وواجهة المستخدم</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">يشير إرسال الرسائل القصيرة مع التشغيل التلقائي أو إمكانية الوصول إلى سلوك حصان طروادة مصرفي نموذجي</string>
+    <string name="risk_rule_access_vpn_traffic">قد يسمح استخدام إمكانية الوصول مع VPN باعتراض حركة المرور والتحكم في الواجهة</string>
+    <string name="risk_rule_installer">يمكن للتطبيق تثبيت تطبيقات أخرى، والاستعلام عن التطبيقات المثبتة، والتحكم في سلوك الجهاز</string>
+    <string name="risk_rule_storage_sms_file">قد يؤدي الوصول الكامل إلى الملفات مع الرسائل القصيرة أو إمكانية الوصول إلى تسريب البيانات ورموز OTP</string>
+    <string name="risk_rule_debuggable">التطبيق قابل للتصحيح (Debuggable)</string>
+    <string name="risk_rule_old_sdk">التطبيق يستهدف إصداراً قديماً</string>
+    <string name="risk_rule_dropper_install">يمكنه تثبيت التطبيقات دون علم المستخدم</string>
+    <string name="risk_rule_null_installer">تم تثبيت التطبيق خارج المتجر الموثوق</string>
+
+    <string name="risk_accessibility_overlay_phishing">قد يؤدي استخدام إمكانية الوصول مع التراكب إلى هجمات تصيد وسرقة بيانات الاعتماد</string>
+    <string name="risk_accessibility_otp_interception">قد يسمح استخدام إمكانية الوصول مع الوصول إلى الرسائل القصيرة باعتراض OTP وتجاوز التحقق الثنائي</string>
+    <string name="risk_accessibility_call_log_abuse">قد يؤدي استخدام إمكانية الوصول مع سجل المكالمات إلى سرقة سجل المكالمات وإجراء مكالمات تلقائية</string>
+    <string name="risk_accessibility_media_spying">قد يسمح استخدام إمكانية الوصول مع الكاميرا أو الميكروفون بالتسجيل الخفي أو التجسس</string>
+    <string name="risk_accessibility_persistence">قد يسمح استخدام إمكانية الوصول مع التشغيل التلقائي بالاستمرارية بعد إعادة تشغيل الجهاز</string>
+    <string name="risk_accessibility_app_install_abuse">قد يسمح استخدام إمكانية الوصول مع أذونات التثبيت بتثبيت برمجيات خبيثة بصمت</string>
+
+    <string name="perm_bind_accessibility_service">تحكم كامل بالجهاز عبر خدمة إمكانية الوصول</string>
+    <string name="perm_system_alert_window">يمكنه العرض فوق التطبيقات الأخرى (هجمات التراكب)</string>
+    <string name="perm_manage_external_storage">وصول كامل إلى جميع الملفات على الجهاز</string>
+    <string name="perm_send_sms">يمكنه إرسال رسائل SMS</string>
+    <string name="perm_receive_sms">يمكنه استقبال رسائل SMS</string>
+    <string name="perm_read_sms">يمكنه قراءة رسائل SMS (خطر OTP)</string>
+    <string name="perm_request_install_packages">يمكنه تثبيت تطبيقات من مصادر غير معروفة</string>
+    <string name="perm_query_all_packages">يمكنه رؤية جميع التطبيقات المثبتة</string>
+    <string name="perm_read_phone_state">الوصول إلى حالة الهاتف والمعرفات</string>
+    <string name="perm_process_outgoing_calls">يمكنه مراقبة المكالمات الصادرة</string>
+    <string name="perm_read_call_log">الوصول إلى سجل المكالمات</string>
+    <string name="perm_call_phone">يمكنه إجراء مكالمات هاتفية</string>
+    <string name="perm_access_fine_location">الوصول إلى الموقع الدقيق</string>
+    <string name="perm_access_background_location">الوصول إلى الموقع في الخلفية</string>
+    <string name="perm_receive_boot_completed">يمكنه التشغيل تلقائياً بعد الإقلاع</string>
+    <string name="perm_ignore_battery_optimizations">يمكنه تجاوز تحسينات البطارية</string>
+    <string name="perm_camera">الوصول إلى الكاميرا</string>
+    <string name="perm_record_audio">الوصول إلى الميكروفون</string>
+    <string name="perm_nearby_wifi_devices">الوصول إلى أجهزة Wi-Fi القريبة</string>
+    <string name="perm_bluetooth_connect">الوصول إلى أجهزة Bluetooth</string>
+    <string name="perm_post_notifications">يمكنه إرسال الإشعارات</string>
+    <string name="perm_read_media_images">الوصول إلى الصور وملفات الوسائط</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">Aplikasi Terpasang</string>
+    <string name="apps_list_search_hint">Cari aplikasi</string>
+    <string name="apps_list_clear_search_content_description">Hapus pencarian</string>
+    <string name="apps_list_app_icon_content_description">Ikon aplikasi %1$s</string>
+
+    <string name="loading_booting_scanner_core">Memulai inti pemindai...</string>
+    <string name="loading_injecting_security_modules">Memuat modul keamanan...</string>
+    <string name="loading_validating_system_integrity">Memvalidasi integritas sistem...</string>
+    <string name="loading_scanning_for_anomalies">Memindai anomali...</string>
+    <string name="loading_breaking_down_app_signatures">Menganalisis tanda tangan aplikasi...</string>
+    <string name="loading_deep_environment_analysis">Analisis lingkungan mendalam sedang berlangsung...</string>
+
+    <string name="loading_analyzing_applications">Menganalisis aplikasi</string>
+</resources>

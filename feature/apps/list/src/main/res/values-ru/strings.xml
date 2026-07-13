@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">Установленные приложения</string>
+    <string name="apps_list_search_hint">Поиск</string>
+    <string name="apps_list_clear_search_content_description">Очистить поиск</string>
+    <string name="apps_list_app_icon_content_description">Иконка приложения %1$s</string>
+
+    <string name="loading_booting_scanner_core">Запуск ядра сканера...</string>
+    <string name="loading_injecting_security_modules">Загрузка модулей безопасности...</string>
+    <string name="loading_validating_system_integrity">Проверка целостности системы...</string>
+    <string name="loading_scanning_for_anomalies">Поиск аномалий...</string>
+    <string name="loading_breaking_down_app_signatures">Анализ подписей приложений...</string>
+    <string name="loading_deep_environment_analysis">Выполняется глубокий анализ среды...</string>
+
+    <string name="loading_analyzing_applications">Анализ приложений</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">Installierte Apps</string>
+    <string name="apps_list_search_hint">Apps suchen</string>
+    <string name="apps_list_clear_search_content_description">Suche löschen</string>
+    <string name="apps_list_app_icon_content_description">App-Symbol %1$s</string>
+
+    <string name="loading_booting_scanner_core">Scanner-Kern wird gestartet...</string>
+    <string name="loading_injecting_security_modules">Sicherheitsmodule werden geladen...</string>
+    <string name="loading_validating_system_integrity">Systemintegrität wird überprüft...</string>
+    <string name="loading_scanning_for_anomalies">Suche nach Anomalien...</string>
+    <string name="loading_breaking_down_app_signatures">App-Signaturen werden analysiert...</string>
+    <string name="loading_deep_environment_analysis">Tiefgehende Umgebungsanalyse läuft...</string>
+
+    <string name="loading_analyzing_applications">Anwendungen werden analysiert</string>
+</resources>

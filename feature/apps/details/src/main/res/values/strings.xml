@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">Application info</string>
+
+    <string name="apps_details_package_name">Package name</string>
+    <string name="apps_details_version">Version</string>
+    <string name="apps_details_version_code">Version code</string>
+    <string name="apps_details_type">Type</string>
+    <string name="apps_details_type_system_app">System app</string>
+    <string name="apps_details_type_user_app">User app</string>
+    <string name="apps_details_target_sdk">Target SDK version</string>
+    <string name="apps_details_installer">Installer</string>
+
+    <string name="apps_details_risk_header">Risk</string>
+    <string name="apps_details_risk_probability">Risk probability</string>
+
+    <string name="apps_details_dates_header">Dates</string>
+    <string name="apps_details_installed">Installed</string>
+    <string name="apps_details_updated">Updated</string>
+
+    <string name="apps_details_permissions_size">Permissions</string>
+
+    <string name="apps_details_show_less">Show less</string>
+    <string name="apps_details_show_more">more</string>
+
+    <string name="risk_none" translatable="false" />
+    <string name="risk_safe">Safe</string>
+    <string name="risk_low">Low risk</string>
+    <string name="risk_medium">Medium risk</string>
+    <string name="risk_high">High risk</string>
+    <string name="risk_critical">Critical risk</string>
+
+    <string name="risk_installation_title">Installation Risk</string>
+    <string name="risk_system_configuration_title">System Configuration Risk</string>
+    <string name="risk_permissions_title">Permissions Risk</string>
+    <string name="risk_ui_abuse_title">UI Abuse Risk</string>
+
+    <string name="risk_installation_description">Risks related to the installation process.</string>
+    <string name="risk_system_configuration_description">Risks from misconfigured system settings.</string>
+    <string name="risk_permissions_description">Risks due to excessive or unsafe permissions.</string>
+    <string name="risk_ui_abuse_description">Risks from UI manipulation or abuse.</string>
+
+    <string name="risk_rule_accesibility">App uses Accessibility Service which allows screen reading and automated actions</string>
+    <string name="risk_rule_accessibility_plus">Accessibility combined with overlay, notifications, or fullscreen intent may indicate screen hijacking risk</string>
+    <string name="risk_rule_access_sms_otp_bypass">Accessibility combined with SMS read/receive indicates a high risk of OTP interception</string>
+    <string name="risk_rule_access_notifications_abuse">Accessibility combined with notification access allows full control over notifications and UI</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">SMS sending combined with auto-start or accessibility indicates a typical banking trojan behavior</string>
+    <string name="risk_rule_access_vpn_traffic">Accessibility combined with VPN may allow traffic interception and UI control</string>
+    <string name="risk_rule_installer">App can install other apps, query installed packages, and control device behavior</string>
+    <string name="risk_rule_storage_sms_file">Full file access combined with SMS or accessibility may lead to data and OTP leakage</string>
+    <string name="risk_rule_debuggable">App is debuggable</string>
+    <string name="risk_rule_old_sdk">App targets old version</string>
+    <string name="risk_rule_dropper_install">Can install applications without user awareness</string>
+    <string name="risk_rule_null_installer">App installed outside trusted store</string>
+
+    <string name="risk_accessibility_overlay_phishing">Accessibility combined with overlay may enable phishing attacks and credential theft</string>
+    <string name="risk_accessibility_otp_interception">Accessibility combined with SMS access may allow OTP interception and 2FA bypass</string>
+    <string name="risk_accessibility_call_log_abuse">Accessibility combined with call logs may allow call history theft and automated calls</string>
+    <string name="risk_accessibility_media_spying">Accessibility combined with camera or microphone may enable covert recording or spying</string>
+    <string name="risk_accessibility_persistence">Accessibility combined with auto-start may allow persistence after device reboot</string>
+    <string name="risk_accessibility_app_install_abuse">Accessibility combined with install permissions may allow silent malware installation</string>
+
+    <string name="perm_bind_accessibility_service">Full device control via Accessibility Service</string>
+    <string name="perm_system_alert_window">Can draw over other apps (overlay attacks)</string>
+    <string name="perm_manage_external_storage">Full access to all files on device</string>
+    <string name="perm_send_sms">Can send SMS messages</string>
+    <string name="perm_receive_sms">Can receive SMS messages</string>
+    <string name="perm_read_sms">Can read SMS messages (OTP risk)</string>
+    <string name="perm_request_install_packages">Can install applications from unknown sources</string>
+    <string name="perm_query_all_packages">Can see all installed applications</string>
+    <string name="perm_read_phone_state">Access to phone state and identifiers</string>
+    <string name="perm_process_outgoing_calls">Can monitor outgoing calls</string>
+    <string name="perm_read_call_log">Access to call history</string>
+    <string name="perm_call_phone">Can make phone calls</string>
+    <string name="perm_access_fine_location">Access to precise location</string>
+    <string name="perm_access_background_location">Access to location in background</string>
+    <string name="perm_receive_boot_completed">Can start automatically after boot</string>
+    <string name="perm_ignore_battery_optimizations">Can bypass battery optimizations</string>
+    <string name="perm_camera">Access to camera</string>
+    <string name="perm_record_audio">Access to microphone</string>
+    <string name="perm_nearby_wifi_devices">Access to nearby Wi-Fi devices</string>
+    <string name="perm_bluetooth_connect">Access to Bluetooth devices</string>
+    <string name="perm_post_notifications">Can send notifications</string>
+    <string name="perm_read_media_images">Access to images and media files</string>
+
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">アプリ情報</string>
+
+    <string name="apps_details_package_name">パッケージ名</string>
+    <string name="apps_details_version">バージョン</string>
+    <string name="apps_details_version_code">バージョンコード</string>
+    <string name="apps_details_type">タイプ</string>
+    <string name="apps_details_type_system_app">システムアプリ</string>
+    <string name="apps_details_type_user_app">ユーザーアプリ</string>
+    <string name="apps_details_target_sdk">対象SDKバージョン</string>
+    <string name="apps_details_installer">インストーラー</string>
+
+    <string name="apps_details_risk_header">リスク</string>
+    <string name="apps_details_risk_probability">リスク確率</string>
+
+    <string name="apps_details_dates_header">日付</string>
+    <string name="apps_details_installed">インストール日</string>
+    <string name="apps_details_updated">更新日</string>
+
+    <string name="apps_details_permissions_size">権限</string>
+
+    <string name="apps_details_show_less">少なく表示</string>
+    <string name="apps_details_show_more">もっと</string>
+
+    <string name="risk_safe">安全</string>
+    <string name="risk_low">低リスク</string>
+    <string name="risk_medium">中リスク</string>
+    <string name="risk_high">高リスク</string>
+    <string name="risk_critical">重大なリスク</string>
+
+    <string name="risk_installation_title">インストールリスク</string>
+    <string name="risk_system_configuration_title">システム構成リスク</string>
+    <string name="risk_permissions_title">権限リスク</string>
+    <string name="risk_ui_abuse_title">UI悪用リスク</string>
+
+    <string name="risk_installation_description">インストールプロセスに関連するリスク。</string>
+    <string name="risk_system_configuration_description">設定ミスによるシステムリスク。</string>
+    <string name="risk_permissions_description">過剰または安全でない権限によるリスク。</string>
+    <string name="risk_ui_abuse_description">UI操作や悪用によるリスク。</string>
+
+    <string name="risk_rule_accesibility">アプリは画面の読み取りや自動操作を可能にするユーザー補助サービスを使用しています</string>
+    <string name="risk_rule_accessibility_plus">ユーザー補助サービスがオーバーレイ、通知、または全画面インテントと組み合わされている場合、画面乗っ取りのリスクを示す可能性があります</string>
+    <string name="risk_rule_access_sms_otp_bypass">ユーザー補助サービスとSMSの読み取り・受信が組み合わされている場合、OTP傍受の重大なリスクがあります</string>
+    <string name="risk_rule_access_notifications_abuse">ユーザー補助サービスと通知アクセスの組み合わせにより、通知やUIを完全に制御できる可能性があります</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">SMS送信と自動起動またはユーザー補助サービスの組み合わせは、典型的なバンキングトロイの木馬の挙動を示します</string>
+    <string name="risk_rule_access_vpn_traffic">ユーザー補助サービスとVPNの組み合わせにより、通信の傍受やUI制御が可能になる場合があります</string>
+    <string name="risk_rule_installer">アプリは他のアプリをインストールしたり、インストール済みパッケージを照会したり、デバイスの動作を制御できます</string>
+    <string name="risk_rule_storage_sms_file">フルファイルアクセスとSMSまたはユーザー補助サービスの組み合わせにより、データやOTPの漏洩につながる可能性があります</string>
+    <string name="risk_rule_debuggable">アプリはデバッグ可能です</string>
+    <string name="risk_rule_old_sdk">アプリは古いバージョンをターゲットにしています</string>
+    <string name="risk_rule_dropper_install">ユーザーの認識なしにアプリをインストールできます</string>
+    <string name="risk_rule_null_installer">信頼されたストア以外からインストールされています</string>
+
+    <string name="risk_accessibility_overlay_phishing">ユーザー補助サービスとオーバーレイの組み合わせにより、フィッシング攻撃や認証情報の窃取が可能になる場合があります</string>
+    <string name="risk_accessibility_otp_interception">ユーザー補助サービスとSMSアクセスの組み合わせにより、OTPの傍受や二要素認証の回避が可能になる場合があります</string>
+    <string name="risk_accessibility_call_log_abuse">ユーザー補助サービスと通話履歴の組み合わせにより、通話履歴の盗難や自動通話が可能になる場合があります</string>
+    <string name="risk_accessibility_media_spying">ユーザー補助サービスとカメラまたはマイクの組み合わせにより、密かに録画や盗聴が行われる可能性があります</string>
+    <string name="risk_accessibility_persistence">ユーザー補助サービスと自動起動の組み合わせにより、再起動後も動作を継続できる可能性があります</string>
+    <string name="risk_accessibility_app_install_abuse">ユーザー補助サービスとインストール権限の組み合わせにより、マルウェアの無断インストールが可能になる場合があります</string>
+
+    <string name="perm_bind_accessibility_service">ユーザー補助サービスによるデバイスの完全制御</string>
+    <string name="perm_system_alert_window">他のアプリの上に表示（オーバーレイ攻撃）</string>
+    <string name="perm_manage_external_storage">デバイス上のすべてのファイルへのフルアクセス</string>
+    <string name="perm_send_sms">SMSメッセージを送信できます</string>
+    <string name="perm_receive_sms">SMSメッセージを受信できます</string>
+    <string name="perm_read_sms">SMSメッセージを読み取れます（OTPリスク）</string>
+    <string name="perm_request_install_packages">不明なソースからアプリをインストールできます</string>
+    <string name="perm_query_all_packages">インストール済みアプリをすべて確認できます</string>
+    <string name="perm_read_phone_state">電話状態および識別情報へのアクセス</string>
+    <string name="perm_process_outgoing_calls">発信通話を監視できます</string>
+    <string name="perm_read_call_log">通話履歴へのアクセス</string>
+    <string name="perm_call_phone">電話を発信できます</string>
+    <string name="perm_access_fine_location">正確な位置情報へのアクセス</string>
+    <string name="perm_access_background_location">バックグラウンドでの位置情報アクセス</string>
+    <string name="perm_receive_boot_completed">起動後に自動的に開始できます</string>
+    <string name="perm_ignore_battery_optimizations">バッテリー最適化を無視できます</string>
+    <string name="perm_camera">カメラへのアクセス</string>
+    <string name="perm_record_audio">マイクへのアクセス</string>
+    <string name="perm_nearby_wifi_devices">近くのWi-Fiデバイスへのアクセス</string>
+    <string name="perm_bluetooth_connect">Bluetoothデバイスへのアクセス</string>
+    <string name="perm_post_notifications">通知を送信できます</string>
+    <string name="perm_read_media_images">画像およびメディアファイルへのアクセス</string>
+</resources>

@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">应用信息</string>
+
+    <string name="apps_details_package_name">包名</string>
+    <string name="apps_details_version">版本</string>
+    <string name="apps_details_version_code">版本代码</string>
+    <string name="apps_details_type">类型</string>
+    <string name="apps_details_type_system_app">系统应用</string>
+    <string name="apps_details_type_user_app">用户应用</string>
+    <string name="apps_details_target_sdk">目标SDK版本</string>
+    <string name="apps_details_installer">安装程序</string>
+
+    <string name="apps_details_risk_header">风险</string>
+    <string name="apps_details_risk_probability">风险概率</string>
+
+    <string name="apps_details_dates_header">日期</string>
+    <string name="apps_details_installed">安装时间</string>
+    <string name="apps_details_updated">更新时间</string>
+
+    <string name="apps_details_permissions_size">权限</string>
+
+    <string name="apps_details_show_less">收起</string>
+    <string name="apps_details_show_more">更多</string>
+
+    <string name="risk_safe">安全</string>
+    <string name="risk_low">低风险</string>
+    <string name="risk_medium">中等风险</string>
+    <string name="risk_high">高风险</string>
+    <string name="risk_critical">严重风险</string>
+
+    <string name="risk_installation_title">安装风险</string>
+    <string name="risk_system_configuration_title">系统配置风险</string>
+    <string name="risk_permissions_title">权限风险</string>
+    <string name="risk_ui_abuse_title">UI滥用风险</string>
+
+    <string name="risk_installation_description">与安装过程相关的风险。</string>
+    <string name="risk_system_configuration_description">由于系统配置错误导致的风险。</string>
+    <string name="risk_permissions_description">由于过多或不安全的权限导致的风险。</string>
+    <string name="risk_ui_abuse_description">来自UI操控或滥用的风险。</string>
+
+    <string name="risk_rule_accesibility">应用程序使用无障碍服务，可实现屏幕朗读和自动化操作</string>
+    <string name="risk_rule_accessibility_plus">无障碍服务结合悬浮窗、通知或全屏意图，可能存在屏幕劫持风险</string>
+    <string name="risk_rule_access_sms_otp_bypass">无障碍服务结合短信读取/接收功能，存在较高的验证码拦截风险</string>
+    <string name="risk_rule_access_notifications_abuse">无障碍服务结合通知访问权限，可完全控制通知和用户界面</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">短信发送结合自启动或无障碍服务，属于典型的银行木马行为</string>
+    <string name="risk_rule_access_vpn_traffic">无障碍服务结合VPN，可能拦截流量并控制用户界面</string>
+    <string name="risk_rule_installer">应用可安装其他应用、查询已安装包列表并控制设备行为</string>
+    <string name="risk_rule_storage_sms_file">完整文件访问权限结合短信或无障服务，可能导致数据和验证码泄露</string>
+    <string name="risk_rule_debuggable">应用处于可调试状态</string>
+    <string name="risk_rule_old_sdk">应用目标版本过低</string>
+    <string name="risk_rule_dropper_install">可在用户无感知的情况下安装应用</string>
+    <string name="risk_rule_null_installer">应用来自可信商店之外的安装源</string>
+
+    <string name="risk_accessibility_overlay_phishing">无障碍服务结合悬浮窗可能导致钓鱼攻击和凭证窃取</string>
+    <string name="risk_accessibility_otp_interception">无障碍服务结合短信访问权限可能导致验证码拦截及双因素认证绕过</string>
+    <string name="risk_accessibility_call_log_abuse">无障碍服务结合通话记录权限可能导致通话历史窃取及自动拨号</string>
+    <string name="risk_accessibility_media_spying">无障碍服务结合摄像头或麦克风权限可能实现隐蔽录制或窃听</string>
+    <string name="risk_accessibility_persistence">无障碍服务结合自启动权限可在设备重启后持续运行</string>
+    <string name="risk_accessibility_app_install_abuse">无障碍服务结合安装权限可能导致恶意软件静默安装</string>
+
+    <string name="perm_bind_accessibility_service">通过无障碍服务完全控制设备</string>
+    <string name="perm_system_alert_window">可悬浮在其他应用上方（悬浮窗攻击风险）</string>
+    <string name="perm_manage_external_storage">完全访问设备上的所有文件</string>
+    <string name="perm_send_sms">可发送短信</string>
+    <string name="perm_receive_sms">可接收短信</string>
+    <string name="perm_read_sms">可读取短信（验证码泄露风险）</string>
+    <string name="perm_request_install_packages">可从未知来源安装应用</string>
+    <string name="perm_query_all_packages">可查看所有已安装的应用</string>
+    <string name="perm_read_phone_state">可访问手机状态和设备标识符</string>
+    <string name="perm_process_outgoing_calls">可监听去电</string>
+    <string name="perm_read_call_log">可访问通话记录</string>
+    <string name="perm_call_phone">可拨打电话</string>
+    <string name="perm_access_fine_location">可访问精确位置</string>
+    <string name="perm_access_background_location">可在后台访问位置</string>
+    <string name="perm_receive_boot_completed">可在开机后自动启动</string>
+    <string name="perm_ignore_battery_optimizations">可绕过电池优化</string>
+    <string name="perm_camera">可访问摄像头</string>
+    <string name="perm_record_audio">可访问麦克风</string>
+    <string name="perm_nearby_wifi_devices">可访问附近的Wi-Fi设备</string>
+    <string name="perm_bluetooth_connect">可访问蓝牙设备</string>
+    <string name="perm_post_notifications">可发送通知</string>
+    <string name="perm_read_media_images">可访问图片和媒体文件</string>
+</resources>

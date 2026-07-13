@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">ข้อมูลแอป</string>
+
+    <string name="apps_details_package_name">ชื่อแพ็กเกจ</string>
+    <string name="apps_details_version">เวอร์ชัน</string>
+    <string name="apps_details_version_code">รหัสเวอร์ชัน</string>
+    <string name="apps_details_type">ประเภท</string>
+    <string name="apps_details_type_system_app">แอประบบ</string>
+    <string name="apps_details_type_user_app">แอปผู้ใช้</string>
+    <string name="apps_details_target_sdk">เวอร์ชัน Target SDK</string>
+    <string name="apps_details_installer">ตัวติดตั้ง</string>
+
+    <string name="apps_details_risk_header">ความเสี่ยง</string>
+    <string name="apps_details_risk_probability">ความน่าจะเป็นของความเสี่ยง</string>
+
+    <string name="apps_details_dates_header">วันที่</string>
+    <string name="apps_details_installed">ติดตั้งแล้ว</string>
+    <string name="apps_details_updated">อัปเดตแล้ว</string>
+
+    <string name="apps_details_permissions_size">สิทธิ์</string>
+
+    <string name="apps_details_show_less">แสดงน้อยลง</string>
+    <string name="apps_details_show_more">เพิ่มเติม</string>
+
+    <string name="risk_safe">ปลอดภัย</string>
+    <string name="risk_low">ความเสี่ยงต่ำ</string>
+    <string name="risk_medium">ความเสี่ยงปานกลาง</string>
+    <string name="risk_high">ความเสี่ยงสูง</string>
+    <string name="risk_critical">ความเสี่ยงร้ายแรง</string>
+
+    <string name="risk_installation_title">ความเสี่ยงในการติดตั้ง</string>
+    <string name="risk_system_configuration_title">ความเสี่ยงการกำหนดค่าระบบ</string>
+    <string name="risk_permissions_title">ความเสี่ยงสิทธิ์</string>
+    <string name="risk_ui_abuse_title">ความเสี่ยงการใช้งาน UI ผิดวัตถุประสงค์</string>
+
+    <string name="risk_installation_description">ความเสี่ยงที่เกี่ยวข้องกับกระบวนการติดตั้ง.</string>
+    <string name="risk_system_configuration_description">ความเสี่ยงจากการตั้งค่าระบบผิดพลาด.</string>
+    <string name="risk_permissions_description">ความเสี่ยงจากสิทธิ์ที่มากเกินไปหรือไม่ปลอดภัย.</string>
+    <string name="risk_ui_abuse_description">ความเสี่ยงจากการจัดการหรือใช้งาน UI อย่างผิดวิธี.</string>
+
+    <string name="risk_rule_accesibility">แอปใช้บริการการช่วยเหลือซึ่งอนุญาตให้อ่านหน้าจอและดำเนินการอัตโนมัติ</string>
+    <string name="risk_rule_accessibility_plus">การช่วยเหลือร่วมกับหน้าจอซ้อน การแจ้งเตือน หรือเจตนาเต็มหน้าจออาจบ่งบอกถึงความเสี่ยงในการถูกยึดหน้าจอ</string>
+    <string name="risk_rule_access_sms_otp_bypass">การช่วยเหลือร่วมกับการอ่าน/รับ SMS บ่งบอกถึงความเสี่ยงสูงในการดักจับ OTP</string>
+    <string name="risk_rule_access_notifications_abuse">การช่วยเหลือร่วมกับการเข้าถึงการแจ้งเตือนทำให้ควบคุมการแจ้งเตือนและส่วนติดต่อผู้ใช้ได้ทั้งหมด</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">การส่ง SMS ร่วมกับการเริ่มต้นอัตโนมัติหรือการช่วยเหลือบ่งบอกถึงพฤติกรรมของแบงก์กิ้งทรอยจันทั่วไป</string>
+    <string name="risk_rule_access_vpn_traffic">การช่วยเหลือร่วมกับ VPN อาจทำให้ดักจับการรับส่งข้อมูลและควบคุมส่วนติดต่อผู้ใช้ได้</string>
+    <string name="risk_rule_installer">แอปสามารถติดตั้งแอปอื่น ตรวจสอบแพ็คเกจที่ติดตั้ง และควบคุมพฤติกรรมของอุปกรณ์</string>
+    <string name="risk_rule_storage_sms_file">การเข้าถึงไฟล์แบบเต็มร่วมกับ SMS หรือการช่วยเหลืออาจนำไปสู่การรั่วไหลของข้อมูลและ OTP</string>
+    <string name="risk_rule_debuggable">แอปสามารถดีบักได้</string>
+    <string name="risk_rule_old_sdk">แอปกำหนดเป้าหมายเวอร์ชันเก่า</string>
+    <string name="risk_rule_dropper_install">สามารถติดตั้งแอปพลิเคชันโดยที่ผู้ใช้ไม่รู้ตัว</string>
+    <string name="risk_rule_null_installer">แอปติดตั้งจากนอกแหล่งเก็บที่เชื่อถือได้</string>
+
+    <string name="risk_accessibility_overlay_phishing">การช่วยเหลือร่วมกับหน้าจอซ้อนอาจเปิดใช้งานการโจมตีแบบฟิชชิ่งและการขโมยข้อมูลรับรอง</string>
+    <string name="risk_accessibility_otp_interception">การช่วยเหลือร่วมกับการเข้าถึง SMS อาจทำให้ดักจับ OTP และบายพาส 2FA ได้</string>
+    <string name="risk_accessibility_call_log_abuse">การช่วยเหลือร่วมกับบันทึกการโทรอาจทำให้ขโมยประวัติการโทรและโทรอัตโนมัติ</string>
+    <string name="risk_accessibility_media_spying">การช่วยเหลือร่วมกับกล้องหรือไมโครโฟนอาจเปิดใช้งานการบันทึกหรือสอดแนมแบบปกปิด</string>
+    <string name="risk_accessibility_persistence">การช่วยเหลือร่วมกับการเริ่มต้นอัตโนมัติอาจทำให้คงอยู่หลังรีบูตอุปกรณ์</string>
+    <string name="risk_accessibility_app_install_abuse">การช่วยเหลือร่วมกับสิทธิ์การติดตั้งอาจทำให้ติดตั้งมัลแวร์แบบเงียบได้</string>
+
+    <string name="perm_bind_accessibility_service">ควบคุมอุปกรณ์แบบเต็มผ่านบริการการช่วยเหลือ</string>
+    <string name="perm_system_alert_window">สามารถวาดทับแอปอื่นได้ (การโจมตีแบบหน้าจอซ้อน)</string>
+    <string name="perm_manage_external_storage">เข้าถึงไฟล์ทั้งหมดบนอุปกรณ์แบบเต็ม</string>
+    <string name="perm_send_sms">สามารถส่งข้อความ SMS</string>
+    <string name="perm_receive_sms">สามารถรับข้อความ SMS</string>
+    <string name="perm_read_sms">สามารถอ่านข้อความ SMS (ความเสี่ยง OTP)</string>
+    <string name="perm_request_install_packages">สามารถติดตั้งแอปพลิเคชันจากแหล่งที่ไม่รู้จัก</string>
+    <string name="perm_query_all_packages">สามารถเห็นแอปพลิเคชันที่ติดตั้งทั้งหมด</string>
+    <string name="perm_read_phone_state">เข้าถึงสถานะโทรศัพท์และตัวระบุ</string>
+    <string name="perm_process_outgoing_calls">สามารถตรวจสอบการโทรออก</string>
+    <string name="perm_read_call_log">เข้าถึงประวัติการโทร</string>
+    <string name="perm_call_phone">สามารถโทรออก</string>
+    <string name="perm_access_fine_location">เข้าถึงตำแหน่งที่แม่นยำ</string>
+    <string name="perm_access_background_location">เข้าถึงตำแหน่งในเบื้องหลัง</string>
+    <string name="perm_receive_boot_completed">สามารถเริ่มต้นอัตโนมัติหลังจากบูต</string>
+    <string name="perm_ignore_battery_optimizations">สามารถบายพาสการเพิ่มประสิทธิภาพแบตเตอรี่</string>
+    <string name="perm_camera">เข้าถึงกล้อง</string>
+    <string name="perm_record_audio">เข้าถึงไมโครโฟน</string>
+    <string name="perm_nearby_wifi_devices">เข้าถึงอุปกรณ์ Wi-Fi ใกล้เคียง</string>
+    <string name="perm_bluetooth_connect">เข้าถึงอุปกรณ์บลูทูธ</string>
+    <string name="perm_post_notifications">สามารถส่งการแจ้งเตือน</string>
+    <string name="perm_read_media_images">เข้าถึงรูปภาพและไฟล์มีเดีย</string>
+</resources>

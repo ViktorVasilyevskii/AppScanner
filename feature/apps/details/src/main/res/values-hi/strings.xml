@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_details_header">ऐप जानकारी</string>
+
+    <string name="apps_details_package_name">पैकेज नाम</string>
+    <string name="apps_details_version">संस्करण</string>
+    <string name="apps_details_version_code">संस्करण कोड</string>
+    <string name="apps_details_type">प्रकार</string>
+    <string name="apps_details_type_system_app">सिस्टम ऐप</string>
+    <string name="apps_details_type_user_app">उपयोगकर्ता ऐप</string>
+    <string name="apps_details_target_sdk">टार्गेट SDK संस्करण</string>
+    <string name="apps_details_installer">इंस्टॉलर</string>
+
+    <string name="apps_details_risk_header">जोखिम</string>
+    <string name="apps_details_risk_probability">जोखिम की संभावना</string>
+
+    <string name="apps_details_dates_header">तिथियाँ</string>
+    <string name="apps_details_installed">इंस्टॉल किया गया</string>
+    <string name="apps_details_updated">अपडेट किया गया</string>
+
+    <string name="apps_details_permissions_size">अनुमतियाँ</string>
+
+    <string name="apps_details_show_less">कम दिखाएँ</string>
+    <string name="apps_details_show_more">और</string>
+
+    <string name="risk_safe">सुरक्षित</string>
+    <string name="risk_low">कम जोखिम</string>
+    <string name="risk_medium">मध्यम जोखिम</string>
+    <string name="risk_high">उच्च जोखिम</string>
+    <string name="risk_critical">गंभीर जोखिम</string>
+
+    <string name="risk_installation_title">स्थापना जोखिम</string>
+    <string name="risk_system_configuration_title">सिस्टम कॉन्फ़िगरेशन जोखिम</string>
+    <string name="risk_permissions_title">अनुमति जोखिम</string>
+    <string name="risk_ui_abuse_title">UI दुरुपयोग जोखिम</string>
+
+    <string name="risk_installation_description">स्थापना प्रक्रिया से संबंधित जोखिम।</string>
+    <string name="risk_system_configuration_description">गलत सिस्टम सेटिंग्स के कारण जोखिम।</string>
+    <string name="risk_permissions_description">अत्यधिक या असुरक्षित अनुमतियों के कारण जोखिम।</string>
+    <string name="risk_ui_abuse_description">UI के दुरुपयोग या हेरफेर के कारण जोखिम।</string>
+
+    <string name="risk_rule_accesibility">ऐप Accessibility Service का उपयोग करता है जो स्क्रीन रीडिंग और स्वचालित क्रियाओं की अनुमति देता है</string>
+    <string name="risk_rule_accessibility_plus">Accessibility के साथ overlay, notifications या fullscreen intent मिलकर स्क्रीन हाईजैकिंग के जोखिम को दर्शा सकते हैं</string>
+    <string name="risk_rule_access_sms_otp_bypass">Accessibility के साथ SMS पढ़ने/प्राप्त करने की अनुमति OTP इंटरसेप्शन का उच्च जोखिम दर्शाती है</string>
+    <string name="risk_rule_access_notifications_abuse">Accessibility के साथ notification access मिलकर notifications और UI पर पूर्ण नियंत्रण दे सकता है</string>
+    <string name="risk_rule_sms_boot_trojan_pattern">SMS भेजने की अनुमति के साथ auto-start या accessibility मिलकर बैंकिंग ट्रोजन जैसा व्यवहार दर्शाते हैं</string>
+    <string name="risk_rule_access_vpn_traffic">Accessibility के साथ VPN मिलकर ट्रैफिक इंटरसेप्शन और UI नियंत्रण की अनुमति दे सकता है</string>
+    <string name="risk_rule_installer">ऐप अन्य ऐप्स इंस्टॉल कर सकता है, इंस्टॉल किए गए पैकेज देख सकता है और डिवाइस व्यवहार नियंत्रित कर सकता है</string>
+    <string name="risk_rule_storage_sms_file">पूर्ण फाइल एक्सेस के साथ SMS या accessibility मिलकर डेटा और OTP लीक का कारण बन सकता है</string>
+    <string name="risk_rule_debuggable">ऐप डिबग करने योग्य है</string>
+    <string name="risk_rule_old_sdk">ऐप पुराने संस्करण को टार्गेट करता है</string>
+    <string name="risk_rule_dropper_install">बिना उपयोगकर्ता की जानकारी के ऐप्स इंस्टॉल कर सकता है</string>
+    <string name="risk_rule_null_installer">ऐप अविश्वसनीय स्रोत से इंस्टॉल किया गया है</string>
+
+    <string name="risk_accessibility_overlay_phishing">Accessibility के साथ overlay मिलकर फ़िशिंग हमलों और क्रेडेंशियल चोरी को सक्षम कर सकता है</string>
+    <string name="risk_accessibility_otp_interception">Accessibility के साथ SMS एक्सेस मिलकर OTP इंटरसेप्शन और 2FA बायपास की अनुमति दे सकता है</string>
+    <string name="risk_accessibility_call_log_abuse">Accessibility के साथ call logs मिलकर कॉल इतिहास चोरी और स्वचालित कॉल की अनुमति दे सकता है</string>
+    <string name="risk_accessibility_media_spying">Accessibility के साथ कैमरा या माइक्रोफोन मिलकर गुप्त रिकॉर्डिंग या जासूसी को सक्षम कर सकता है</string>
+    <string name="risk_accessibility_persistence">Accessibility के साथ auto-start मिलकर डिवाइस रीबूट के बाद भी स्थायित्व बनाए रख सकता है</string>
+    <string name="risk_accessibility_app_install_abuse">Accessibility के साथ install permissions मिलकर चुपचाप मैलवेयर इंस्टॉलेशन की अनुमति दे सकता है</string>
+
+    <string name="perm_bind_accessibility_service">Accessibility Service के माध्यम से पूर्ण डिवाइस नियंत्रण</string>
+    <string name="perm_system_alert_window">अन्य ऐप्स के ऊपर दिखा सकता है (overlay हमले)</string>
+    <string name="perm_manage_external_storage">डिवाइस की सभी फाइलों तक पूर्ण पहुंच</string>
+    <string name="perm_send_sms">SMS संदेश भेज सकता है</string>
+    <string name="perm_receive_sms">SMS संदेश प्राप्त कर सकता है</string>
+    <string name="perm_read_sms">SMS संदेश पढ़ सकता है (OTP जोखिम)</string>
+    <string name="perm_request_install_packages">अज्ञात स्रोतों से ऐप्स इंस्टॉल कर सकता है</string>
+    <string name="perm_query_all_packages">सभी इंस्टॉल किए गए ऐप्स देख सकता है</string>
+    <string name="perm_read_phone_state">फोन स्टेट और पहचानकर्ताओं तक पहुंच</string>
+    <string name="perm_process_outgoing_calls">आउटगोइंग कॉल्स की निगरानी कर सकता है</string>
+    <string name="perm_read_call_log">कॉल इतिहास तक पहुंच</string>
+    <string name="perm_call_phone">फोन कॉल कर सकता है</string>
+    <string name="perm_access_fine_location">सटीक लोकेशन तक पहुंच</string>
+    <string name="perm_access_background_location">बैकग्राउंड में लोकेशन तक पहुंच</string>
+    <string name="perm_receive_boot_completed">डिवाइस बूट होने पर स्वतः शुरू हो सकता है</string>
+    <string name="perm_ignore_battery_optimizations">बैटरी ऑप्टिमाइजेशन को बायपास कर सकता है</string>
+    <string name="perm_camera">कैमरा तक पहुंच</string>
+    <string name="perm_record_audio">माइक्रोफोन तक पहुंच</string>
+    <string name="perm_nearby_wifi_devices">नजदीकी Wi-Fi डिवाइसों तक पहुंच</string>
+    <string name="perm_bluetooth_connect">Bluetooth डिवाइसों तक पहुंच</string>
+    <string name="perm_post_notifications">नोटिफिकेशन भेज सकता है</string>
+    <string name="perm_read_media_images">छवियों और मीडिया फाइलों तक पहुंच</string>
+</resources>

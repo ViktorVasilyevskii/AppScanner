@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">インストール済みアプリ</string>
+    <string name="apps_list_search_hint">アプリを検索</string>
+    <string name="apps_list_clear_search_content_description">検索をクリア</string>
+    <string name="apps_list_app_icon_content_description">アプリアイコン %1$s</string>
+
+    <string name="loading_booting_scanner_core">スキャナーコアを起動しています...</string>
+    <string name="loading_injecting_security_modules">セキュリティモジュールを読み込んでいます...</string>
+    <string name="loading_validating_system_integrity">システム整合性を検証しています...</string>
+    <string name="loading_scanning_for_anomalies">異常をスキャンしています...</string>
+    <string name="loading_breaking_down_app_signatures">アプリ署名を解析しています...</string>
+    <string name="loading_deep_environment_analysis">環境の詳細分析を実行しています...</string>
+
+    <string name="loading_analyzing_applications">アプリケーションを解析しています</string>
+</resources>

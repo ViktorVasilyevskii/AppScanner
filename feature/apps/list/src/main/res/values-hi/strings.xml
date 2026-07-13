@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">इंस्टॉल किए गए ऐप्स</string>
+    <string name="apps_list_search_hint">ऐप्स खोजें</string>
+    <string name="apps_list_clear_search_content_description">खोज साफ़ करें</string>
+    <string name="apps_list_app_icon_content_description">ऐप आइकन %1$s</string>
+
+    <string name="loading_booting_scanner_core">स्कैनर कोर प्रारंभ किया जा रहा है...</string>
+    <string name="loading_injecting_security_modules">सुरक्षा मॉड्यूल लोड किए जा रहे हैं...</string>
+    <string name="loading_validating_system_integrity">सिस्टम अखंडता सत्यापित की जा रही है...</string>
+    <string name="loading_scanning_for_anomalies">असामान्यताओं की जांच की जा रही है...</string>
+    <string name="loading_breaking_down_app_signatures">ऐप हस्ताक्षरों का विश्लेषण किया जा रहा है...</string>
+    <string name="loading_deep_environment_analysis">पर्यावरण का गहन विश्लेषण जारी है...</string>
+
+    <string name="loading_analyzing_applications">एप्लिकेशन का विश्लेषण किया जा रहा है</string>
+</resources>

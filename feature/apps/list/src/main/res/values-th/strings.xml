@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">แอปที่ติดตั้ง</string>
+    <string name="apps_list_search_hint">ค้นหาแอป</string>
+    <string name="apps_list_clear_search_content_description">ล้างการค้นหา</string>
+    <string name="apps_list_app_icon_content_description">ไอคอนแอป %1$s</string>
+
+    <string name="loading_booting_scanner_core">กำลังเริ่มต้นแกนสแกนเนอร์...</string>
+    <string name="loading_injecting_security_modules">กำลังโหลดโมดูลความปลอดภัย...</string>
+    <string name="loading_validating_system_integrity">กำลังตรวจสอบความสมบูรณ์ของระบบ...</string>
+    <string name="loading_scanning_for_anomalies">กำลังสแกนหาความผิดปกติ...</string>
+    <string name="loading_breaking_down_app_signatures">กำลังวิเคราะห์ลายเซ็นของแอป...</string>
+    <string name="loading_deep_environment_analysis">กำลังวิเคราะห์สภาพแวดล้อมเชิงลึก...</string>
+
+    <string name="loading_analyzing_applications">กำลังวิเคราะห์แอปพลิเคชัน</string>
+</resources>

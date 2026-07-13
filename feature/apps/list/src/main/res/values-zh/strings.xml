@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apps_list_title">已安装的应用</string>
+    <string name="apps_list_search_hint">搜索应用</string>
+    <string name="apps_list_clear_search_content_description">清除搜索</string>
+    <string name="apps_list_app_icon_content_description">应用图标 %1$s</string>
+
+    <string name="loading_booting_scanner_core">正在启动扫描核心...</string>
+    <string name="loading_injecting_security_modules">正在加载安全模块...</string>
+    <string name="loading_validating_system_integrity">正在验证系统完整性...</string>
+    <string name="loading_scanning_for_anomalies">正在扫描异常...</string>
+    <string name="loading_breaking_down_app_signatures">正在分析应用签名...</string>
+    <string name="loading_deep_environment_analysis">正在进行深度环境分析...</string>
+
+    <string name="loading_analyzing_applications">正在分析应用程序</string>
+</resources>
