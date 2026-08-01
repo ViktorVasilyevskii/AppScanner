@@ -11,9 +11,9 @@ AppDangerScanner is an Android application that analyzes installed applications 
 The project demonstrates a modular Android architecture and serves as a foundation for a future reusable security scanning SDK.
 
 ## Screenshots
-<img width="1080" height="2257" alt="Screenshot_20260801-122615" src="https://github.com/user-attachments/assets/6589a169-3d09-49f1-996d-4f895e4aea62" />
-<img width="1080" height="2264" alt="Screenshot_20260801-122724" src="https://github.com/user-attachments/assets/a239056b-016e-41a8-9a31-5dec0070ec7e" />
-<img width="1080" height="2268" alt="Screenshot_20260801-122715" src="https://github.com/user-attachments/assets/be6c00cc-b670-4b1b-9a62-e2c0508d282e" />
+<img width="300" alt="Screenshot_1" src="https://github.com/user-attachments/assets/6589a169-3d09-49f1-996d-4f895e4aea62" />
+<img width="300" alt="Screenshot_2" src="https://github.com/user-attachments/assets/be6c00cc-b670-4b1b-9a62-e2c0508d282e" />
+<img width="300" alt="Screenshot_3" src="https://github.com/user-attachments/assets/a239056b-016e-41a8-9a31-5dec0070ec7e" />
 
 ## Features
 
